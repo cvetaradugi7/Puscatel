@@ -98,8 +98,8 @@ class App:
     def ui(self):
             r = self.root = tk.Tk()
             r.title("Пускатель"); r.geometry(self.d["geometry"]); r.configure(bg=PAPER)
-            if os.path.isfile(os.path.join(BASE, "puscatel.ico")):
-                r.iconbitmap(os.path.join(BASE, "puscatel.ico"))
+            if os.path.isfile(os.path.join(BASE, "Puscatel.ico")):
+                r.iconbitmap(os.path.join(BASE, "Puscatel.ico"))
             self.style = ttk.Style(r); self.style.theme_use("clam")
             self.style.configure(".", background=PAPER, foreground=INK, fieldbackground=PAPER)
             self.style.map("Treeview", background=[("selected", SEL)], foreground=[("selected", INK)])
@@ -203,7 +203,7 @@ class App:
             meipass = getattr(sys, "_MEIPASS", BASE)
             ico = next((p for p in (
                 os.path.join(meipass, "_embedded_app_icon.ico"),
-                os.path.join(BASE, "puscatel.ico"),
+                os.path.join(BASE, "Puscatel.ico"),
             ) if os.path.isfile(p)), None)
             hico = u32.LoadImageW(None, ico, 1, 16, 16, 0x0010) if ico else None
 
