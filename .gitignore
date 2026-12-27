@@ -1,0 +1,12 @@
+Puscatel.json
+Puscatel.json.bad
+Puscatel.json.tmp
+Puscatel_cache.json
+Puscatel_cache.json.tmp
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
